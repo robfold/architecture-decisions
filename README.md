@@ -76,6 +76,7 @@ The skill follows local repository conventions first. When none exist, it uses a
 - [Markdown Architectural Decision Records (MADR)](https://adr.github.io/madr/)
 - CMU Software Engineering Institute, [The Architecture Tradeoff Analysis Method](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
 - Martin Fowler, [Architecture Decision Record](https://martinfowler.com/bliki/ArchitectureDecisionRecord.html)
+- Matt Pocock, [`mattpocock/skills` domain-modeling ADR format](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) (MIT): the "surprising without context" test and the one-paragraph minimal record. Ideas only; the text is new.
 
 ## License
 

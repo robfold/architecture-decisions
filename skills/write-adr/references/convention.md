@@ -20,6 +20,7 @@ Write an ADR when at least one condition is true and the rationale would otherwi
 - It materially trades one quality attribute for another.
 - It departs from an established project or platform default.
 - The same decision is likely to be challenged or repeated by future maintainers.
+- A future reader would find the choice surprising without its context: a deliberate deviation someone would "fix", or a constraint the code does not show (a contract, a compliance rule, a partner limit).
 
 Do not write an ADR for routine refactors, narrow visual changes, variable names, ordinary dependency patches, isolated test placement, or choices already covered by an accepted ADR without new trade-offs. Use the smallest durable surface that closes the uncertainty: issue, pull request, commit, design note, or runbook.
 
@@ -47,7 +48,7 @@ Do not rewrite an implemented accepted ADR to make history look cleaner. Create 
 
 ## Default record
 
-Follow local conventions first. When none exist, use only sections that contain information:
+Follow local conventions first. When none exist, use only sections that contain information. The minimal record is one paragraph under the title: the context, the decision, and why. Use it when the other sections would only repeat that paragraph; the value is in recording that the decision was made and why. Otherwise use this default:
 
 ```markdown
 # ADR-NNNN: <decision in a short active phrase>
