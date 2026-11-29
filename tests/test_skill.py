@@ -56,6 +56,8 @@ class WriteAdrSkillTest(unittest.TestCase):
             "Superseded",
             "new ADR",
             "ATAM-lite",
+            "surprising without its context",
+            "one paragraph",
         ):
             self.assertIn(phrase, text)
 
@@ -93,6 +95,7 @@ class PublicSurfaceTest(unittest.TestCase):
             "ISO/IEC/IEEE 42010",
             "MADR",
             "ATAM",
+            "Matt Pocock",
         ):
             self.assertIn(phrase, text)
 

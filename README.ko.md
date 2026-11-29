@@ -76,6 +76,7 @@ $write-adr 이 Rails 서비스에 Redis와 Sidekiq를 추가할지 결정 중이
 - [Markdown Architectural Decision Records (MADR)](https://adr.github.io/madr/)
 - CMU Software Engineering Institute, [The Architecture Tradeoff Analysis Method](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
 - Martin Fowler, [Architecture Decision Record](https://martinfowler.com/bliki/ArchitectureDecisionRecord.html)
+- Matt Pocock, [`mattpocock/skills` domain-modeling ADR 형식](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) (MIT): "맥락 없이 보면 놀라운 선택" 기준과 한 문단짜리 최소 기록. 아이디어만 가져왔고 문장은 새로 썼습니다.
 
 ## 라이선스
 
