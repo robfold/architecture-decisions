@@ -68,6 +68,12 @@ The skill follows local repository conventions first. When none exist, it uses a
 - No automatic approval, commit, publication, or external-system write.
 - No claim that every design choice is architecture.
 
+## Testing
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 ## Sources
 
 - Michael Nygard, [Documenting Architecture Decisions](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions)

@@ -68,6 +68,12 @@ $write-adr 이 Rails 서비스에 Redis와 Sidekiq를 추가할지 결정 중이
 - 승인, commit, 공개, 외부 시스템 write를 자동으로 수행하지 않습니다.
 - 모든 설계 선택을 아키텍처라고 부르지 않습니다.
 
+## 시험
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 ## 근거 자료
 
 - Michael Nygard, [Documenting Architecture Decisions](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
